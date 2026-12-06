@@ -29,6 +29,12 @@ The diagram summarizes the project's end-to-end workflow: MicroLens data and use
 
 ![Graphical abstract — Multimodal CTR Prediction](assets/graphical_abstract.png)
 
+## Project presentation
+
+Watch this short presentation for an overview of the project, including the overall approach, modeling choices, and evaluation results.
+
+[▶ Watch the project presentation](https://drive.google.com/file/d/1TXOa3R04UNIXgwlmkiehff4s5atsPqsJ/view?usp=sharing)
+
 ## 1. Project overview
 
 The goal is to estimate the click-through probability (**pCTR**) of candidate items shown to a user. The project explores two complementary ways to improve recommendation quality:
