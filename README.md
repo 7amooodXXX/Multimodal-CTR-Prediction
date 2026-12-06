@@ -359,7 +359,11 @@ PROJECT_DIR = "/content/drive/MyDrive/mmctr"
 
 Update `PROJECT_DIR` and the data-search paths if your Drive folder uses a different location.
 
-**Important:** the uploaded archive does not contain `src/mmctr_utils.py`, although notebooks 04–07 and the Upgrade notebooks import the helper module as `mmctr_utils`. Restore this file from the original project folder in Google Drive and place it at `src/mmctr_utils.py` before attempting a clean re-run of those notebooks. Without it, the notebooks that import the helper cannot be reproduced from this repository alone.
+**Important:** The helper module is included in this repository at
+`src/mmctr_utils.py`. The notebooks import it as
+`mmctr_utils`. Make sure that the `src/` directory is
+available on Python's module search path when running
+the notebooks.
 
 
 ### 10.4 Notebook execution order
