@@ -1,0 +1,60 @@
+{
+  "tâche": "Task 1&2 amélioré",
+  "meilleur_entraînement": "C. enrichi, lr identifiant × 0,3",
+  "embeddings": "v2 hybride",
+  "entraînements": {
+    "A. v1 (notebook 04)": {
+      "auc_validation": 0.7930394350554244,
+      "logloss_validation": 0.40725000933749644,
+      "top1": 0.5328170007642113,
+      "meilleure_époque": 3
+    },
+    "A. v2 contenu seul": {
+      "auc_validation": 0.800905019044965,
+      "logloss_validation": 0.40213860313714717,
+      "top1": 0.5461907001352067,
+      "meilleure_époque": 3
+    },
+    "A. v2 hybride": {
+      "auc_validation": 0.8066393069006937,
+      "logloss_validation": 0.395676082652209,
+      "top1": 0.5562724119687261,
+      "meilleure_époque": 2
+    },
+    "B. modèle enrichi (ordre)": {
+      "auc_validation": 0.8085630573986695,
+      "logloss_validation": 0.3941477901350908,
+      "top1": 0.5590941155722767,
+      "meilleure_époque": 2
+    },
+    "C. enrichi, lr identifiant × 0,3": {
+      "auc_validation": 0.8104664022191103,
+      "logloss_validation": 0.39334264214128717,
+      "top1": 0.5638410440303333,
+      "meilleure_époque": 4
+    }
+  },
+  "bilan": {
+    "Baseline (DIN, embeddings fournis)": {
+      "auc_validation": 0.760208,
+      "fichier": "/content/drive/MyDrive/mmctr/results/baseline/submission_baseline/prediction_baseline.zip"
+    },
+    "Task 1 (DIN, embeddings appris v1)": {
+      "auc_validation": 0.784177,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task1/submission_task1/prediction_task1.zip"
+    },
+    "Task 2 (modèle maison, embeddings fournis)": {
+      "auc_validation": 0.7601918216442288,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task2/submission_task2/prediction_task2.zip"
+    },
+    "Task 1&2 (notebook 07, embeddings v1)": {
+      "auc_validation": 0.7929579301642181,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task12/submission_task12/prediction_task12.zip"
+    },
+    "Task 1&2 (notebook 09, embeddings v2 et modèle enrichi)": {
+      "auc_validation": 0.8104664022191103,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task12/submission_task12_v2/prediction_task12_v2.zip"
+    }
+  },
+  "soumission_proposée": "Task 1&2 (notebook 09, embeddings v2 et modèle enrichi)"
+}

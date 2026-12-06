@@ -1,0 +1,25 @@
+{
+  "tâche": "Task 1",
+  "embedding": "encodeur texte + image appris sur les historiques",
+  "proxy_validation": {
+    "auc": 0.6100512108013453,
+    "top1": 0.33359296925518783,
+    "epoque": 12
+  },
+  "essais": {
+    "Task 1 (hyperparamètres du baseline)": {
+      "hp": {
+        "embedding_dim": [
+          64
+        ],
+        "embedding_regularizer": [
+          1e-06
+        ]
+      },
+      "auc_validation": 0.784177,
+      "logloss_validation": 0.413063,
+      "meilleure_époque": 3
+    }
+  },
+  "baseline_auc_validation": 0.760208
+}

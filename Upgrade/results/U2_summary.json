@@ -1,0 +1,76 @@
+{
+  "tâche": "Upgrade 2",
+  "meilleur_entraînement": "B2. + délais + transformer, EMA",
+  "embeddings": "Upgrade : hybride propre",
+  "modele": {
+    "use_sim": true,
+    "use_ordre": true,
+    "use_temps": true,
+    "use_tr": true
+  },
+  "entraînements": {
+    "A1. notebook 09 : v2 hybride": {
+      "auc_validation": 0.81046485016256,
+      "logloss_validation": 0.3933434890588451,
+      "top1": 0.5639439186408794,
+      "meilleure_époque": 4,
+      "poids": "brut"
+    },
+    "A2. Upgrade : contenu seul propre": {
+      "auc_validation": 0.8056819820165001,
+      "logloss_validation": 0.397204079875483,
+      "top1": 0.5531420845335371,
+      "meilleure_époque": 4,
+      "poids": "brut"
+    },
+    "A3. Upgrade : hybride propre": {
+      "auc_validation": 0.8148601963701516,
+      "logloss_validation": 0.3898126623879512,
+      "top1": 0.5706160719534419,
+      "meilleure_époque": 4,
+      "poids": "brut"
+    },
+    "B1. + délais, EMA": {
+      "auc_validation": 0.8743055147640949,
+      "logloss_validation": 0.3368489765842004,
+      "top1": 0.6648786079595556,
+      "meilleure_époque": 6,
+      "poids": "brut"
+    },
+    "B2. + délais + transformer, EMA": {
+      "auc_validation": 0.8763442780034398,
+      "logloss_validation": 0.33410337178532235,
+      "top1": 0.6683616483451884,
+      "meilleure_époque": 8,
+      "poids": "EMA"
+    }
+  },
+  "auc_notebook_09": 0.8104664022191103,
+  "bilan": {
+    "Baseline (DIN, embeddings fournis)": {
+      "auc_validation": 0.760208,
+      "fichier": "/content/drive/MyDrive/mmctr/results/baseline/submission_baseline/prediction_baseline.zip"
+    },
+    "Task 1 (DIN, embeddings appris v1)": {
+      "auc_validation": 0.784177,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task1/submission_task1/prediction_task1.zip"
+    },
+    "Task 2 (modèle maison, embeddings fournis)": {
+      "auc_validation": 0.7601918216442288,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task2/submission_task2/prediction_task2.zip"
+    },
+    "Task 1&2 (notebook 07, embeddings v1)": {
+      "auc_validation": 0.7929579301642181,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task12/submission_task12/prediction_task12.zip"
+    },
+    "Task 1&2 (notebook 09, embeddings v2 et modèle enrichi)": {
+      "auc_validation": 0.8104664022191103,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task12/submission_task12_v2/prediction_task12_v2.zip"
+    },
+    "Task 1&2 Upgrade (embeddings propres, modèle enrichi)": {
+      "auc_validation": 0.8763442780034398,
+      "fichier": "/content/drive/MyDrive/mmctr/Upgrade/submission/prediction_upgrade.zip"
+    }
+  },
+  "soumission_proposée": "Task 1&2 Upgrade (embeddings propres, modèle enrichi)"
+}

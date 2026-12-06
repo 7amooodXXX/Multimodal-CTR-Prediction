@@ -1,0 +1,33 @@
+{
+  "fuite_mesuree": {
+    "cliqués": {
+      "retrouves": 41653,
+      "total": 41653,
+      "part": 1.0
+    },
+    "non cliqués": {
+      "retrouves": 0,
+      "total": 166612,
+      "part": 0.0
+    }
+  },
+  "historiques_propres": 900000,
+  "pas": 8000,
+  "embeddings_propres": {
+    "contenu seul": {
+      "auc_proxy_moyenne": 0.6479801706410626,
+      "top1_moyenne": 0.35457938980659576,
+      "auc_proxy_sequence": 0.6626938373112587,
+      "top1_sequence": 0.3967579801305038,
+      "pas": 8000
+    },
+    "hybride (contenu + identifiant)": {
+      "auc_proxy_moyenne": 0.6551799085205688,
+      "top1_moyenne": 0.3698195285403562,
+      "auc_proxy_sequence": 0.696766969023899,
+      "top1_sequence": 0.43311680677208864,
+      "pas": 6000
+    }
+  },
+  "meilleur": "hybride (contenu + identifiant)"
+}

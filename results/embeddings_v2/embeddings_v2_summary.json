@@ -1,0 +1,29 @@
+{
+  "reperes": {
+    "fournis": {
+      "auc": 0.5476742309914437,
+      "top1": 0.25146963729351596
+    },
+    "v1 (notebook 04)": {
+      "auc": 0.6100512117192747,
+      "top1": 0.33359296925518783
+    }
+  },
+  "v2": {
+    "contenu seul": {
+      "auc_proxy_moyenne": 0.6470816307086509,
+      "top1_moyenne": 0.3546234789254012,
+      "auc_proxy_sequence": 0.6631640988099106,
+      "top1_sequence": 0.3956998412791723,
+      "pas": 6000
+    },
+    "hybride (contenu + identifiant)": {
+      "auc_proxy_moyenne": 0.6515330743058654,
+      "top1_moyenne": 0.36429369231673625,
+      "auc_proxy_sequence": 0.6869646865758859,
+      "top1_sequence": 0.41961084004467697,
+      "pas": 3000
+    }
+  },
+  "meilleur": "hybride (contenu + identifiant)"
+}

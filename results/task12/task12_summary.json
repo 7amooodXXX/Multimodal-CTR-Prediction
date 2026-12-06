@@ -1,0 +1,43 @@
+{
+  "tâche": "Task 1&2",
+  "meilleure_variante": "+ similarités de contenu",
+  "variantes": {
+    "base (sans similarités)": {
+      "auc_validation": 0.7913948476894466,
+      "logloss_validation": 0.4087884273856972,
+      "top1": 0.5288783728175886,
+      "meilleure_époque": 3
+    },
+    "+ similarités de contenu": {
+      "auc_validation": 0.7929579301642181,
+      "logloss_validation": 0.40763259619096115,
+      "top1": 0.53130327435189,
+      "meilleure_époque": 3
+    },
+    "+ similarités, sans identifiant": {
+      "auc_validation": 0.7579392687436016,
+      "logloss_validation": 0.42922540057005215,
+      "top1": 0.474957380518488,
+      "meilleure_époque": 8
+    }
+  },
+  "bilan": {
+    "Baseline (DIN, embeddings fournis)": {
+      "auc_validation": 0.760208,
+      "fichier": "/content/drive/MyDrive/mmctr/results/baseline/submission_baseline/prediction_baseline.zip"
+    },
+    "Task 1 (DIN, embeddings appris)": {
+      "auc_validation": 0.784177,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task1/submission_task1/prediction_task1.zip"
+    },
+    "Task 2 (modèle maison, embeddings fournis)": {
+      "auc_validation": 0.7601918216442288,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task2/submission_task2/prediction_task2.zip"
+    },
+    "Task 1&2 (modèle maison, embeddings appris)": {
+      "auc_validation": 0.7929579301642181,
+      "fichier": "/content/drive/MyDrive/mmctr/results/task12/submission_task12/prediction_task12.zip"
+    }
+  },
+  "soumission_proposée": "Task 1&2 (modèle maison, embeddings appris)"
+}

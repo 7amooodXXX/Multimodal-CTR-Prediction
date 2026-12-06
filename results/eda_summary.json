@@ -1,0 +1,52 @@
+{
+  "lignes": {
+    "train": 6155540,
+    "valid": 340220,
+    "test": 343025
+  },
+  "utilisateurs": {
+    "train": 900000,
+    "valid": 50000,
+    "test": 50000
+  },
+  "taux_de_clic": {
+    "train": 0.2,
+    "valid": 0.2
+  },
+  "decoupage_chronologique": false,
+  "recouvrement_avec_train": {
+    "valid": {
+      "utilisateurs vus en train": 0.0,
+      "items vus en train": 0.9992798777261772
+    },
+    "test": {
+      "utilisateurs vus en train": 0.0,
+      "items vus en train": 0.9992828511041469
+    }
+  },
+  "groupes_utilisateur_instant_train": {
+    "nombre": 1231108,
+    "part_un_clic": 1.0,
+    "part_zero_clic": 0.0,
+    "taille_moyenne": 5.0
+  },
+  "items_train": {
+    "distincts": 74745,
+    "part_lignes_top1pct": 0.18922027961803514,
+    "part_vus_moins_de_10_fois": 0.33954110642852364
+  },
+  "utilisateurs_une_seule_presentation_train": 0.7357977777777778,
+  "historiques": {
+    "longueur_max": 50,
+    "vides": 0.0,
+    "complets": 0.029305664163359252,
+    "moyenne_items_reels": 11.17377945320684,
+    "minimum_items_reels": 4
+  },
+  "reperes_auc_valid": {
+    "likes_level (brut)": 0.5132016506842366,
+    "views_level (brut)": 0.520852406942387,
+    "fréquence de l'item (train)": 0.3524450201213311,
+    "taux de clic de l'item (train, lissé)": 0.7011362214157274
+  }
+}
